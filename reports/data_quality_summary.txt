@@ -1,0 +1,23 @@
+DAY 1 DATA QUALITY SUMMARY
+
+Total CSV datasets: 10
+Total original records: 87533
+
+Fund Master Records: 40
+NAV History Records: 46000
+
+Matching AMFI Codes: 40
+Missing AMFI Codes: 0
+
+Duplicate Fund Master Rows: 0
+Duplicate NAV History Rows: 0
+
+Missing Fund Master Values: 0
+Missing NAV History Values: 0
+
+SIP Dataset:
+12 missing values in yoy_growth_pct.
+
+Conclusion:
+All 40 AMFI codes in Fund Master exist in NAV History.
+No duplicate rows were found in the datasets.
