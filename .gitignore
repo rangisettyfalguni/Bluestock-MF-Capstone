@@ -2,3 +2,20 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .env
+# Python cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment files
+.env
+.venv/
+venv/
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
